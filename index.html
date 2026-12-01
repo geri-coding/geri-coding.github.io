@@ -10,6 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="portfolio.css">
+<style>
+  /* Fix 2: slow the headshot entrance + Loomis draw animation */
+  .hero-photo img { animation-duration: 2.5s !important; transition-duration: 2.5s !important; animation-timing-function: ease-out !important; }
+  .draw-svg .draw { animation-duration: 2.5s !important; transition-duration: 2.5s !important; }
+</style>
 <script>
   /* Set theme before paint to avoid flash */
   (function () {
@@ -28,6 +33,7 @@
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#art">Art</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -52,10 +58,10 @@
         <span class="tag">MSHCI</span>
       </div>
       <p class="hero-bio">
-        <!-- [ Bio copy — please review/replace with your preferred wording ] -->
-        I design for the moments where complex systems meet real people under pressure. Over 10 years
-        in User Experience, trained in Human Factors, I bring cognitive science and systems thinking
-        to enterprise, healthcare, and industrial products — reducing error, not just polishing screens.
+        Human Factors is my foundation: I design for cognition, workload, and error, not just
+        aesthetics. It's how I became a co-inventor on 12 patents, and why regulated industries,
+        healthcare, government Medicare systems, and retail supply chain, trust me with their
+        most complex workflows.
       </p>
       <div class="hero-cta">
         <a href="#work" class="btn btn-filled">View my work</a>
@@ -63,26 +69,47 @@
       </div>
     </div>
     <div class="hero-right reveal">
-      <div class="portrait-frame">
-        <img src="images/portrait.jpg" alt="Portrait of Geri Arnold" onerror="this.closest('.portrait-frame').classList.add('portrait-fallback')">
+      <div class="hero-photo">
+        <img src="assets/images/geri_hero_headshot_light.png" alt="Geri Arnold" class="theme-light" />
+        <img src="assets/images/geri_hero_headshot_dark.png" alt="Geri Arnold" class="theme-dark" />
+        <div class="hero-overlay">
+          <svg class="draw-svg" viewBox="0 0 559 562" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+            <path class="draw" d="M283.791 77.19C330.058 77.19 367.564 114.7 367.564 160.97C367.564 207.23 330.058 244.74 283.791 244.74C237.525 244.74 200.018 207.23 200.018 160.97C200.018 114.7 237.525 77.19 283.791 77.19Z" stroke="currentColor" stroke-width="2"/>
+            <path class="draw" d="M0.5 163.1L558.5 163.1" stroke="currentColor" stroke-linecap="round" stroke-dasharray="4 4"/>
+            <ellipse class="draw" cx="283.793" cy="241.44" rx="72.97" ry="72.97" stroke="currentColor" stroke-width="2"/>
+            <path class="draw" d="M283.339 76.93C336.309 76.93 379.903 129.7 379.903 195.7C379.903 261.69 336.309 314.47 283.339 314.47C230.368 314.47 186.774 261.69 186.774 195.7C186.774 129.7 230.368 76.93 283.339 76.93Z" stroke="currentColor" stroke-width="4"/>
+            <line class="draw" x1="1" y1="177.64" x2="558" y2="177.64" stroke="currentColor" stroke-linecap="round" stroke-dasharray="4 4"/>
+            <line class="draw" x1="248.88" y1="0" x2="247.81" y2="558" stroke="currentColor" stroke-dasharray="4 4"/>
+            <line class="draw" x1="321.85" y1="0" x2="321.85" y2="558" stroke="currentColor" stroke-dasharray="4 4"/>
+            <line class="draw" x1="225.85" y1="298.31" x2="225.85" y2="348.75" stroke="currentColor" stroke-dasharray="2 2"/>
+            <line class="draw" x1="226.92" y1="321.93" x2="74.5" y2="369.1" stroke="currentColor" stroke-dasharray="2 2"/>
+            <line class="draw" x1="94.93" y1="357.34" x2="55.25" y2="561" stroke="currentColor" stroke-dasharray="2 2"/>
+            <line class="draw" x1="334.23" y1="321.93" x2="486.5" y2="369.1" stroke="currentColor" stroke-dasharray="2 2"/>
+            <line class="draw" x1="466.22" y1="357.34" x2="505.3" y2="558" stroke="currentColor" stroke-dasharray="2 2"/>
+          </svg>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- COACHING -->
-  <section class="coaching">
+  <!-- HIRE ME -->
+  <section class="coaching hire">
     <div class="divider"></div>
     <div class="coaching-inner">
       <div class="coaching-left reveal">
-        <p class="eyebrow">Coaching &amp; Consulting</p>
+        <p class="eyebrow">Hire me</p>
         <p class="coaching-desc">
-          I coach designers and teams on applying Human Factors methods inside real engineering
-          orgs — and consult on UX strategy for products that need to be safe, not just usable.
+          I'm open to full-time roles focused on Human Factors, ergonomics, and healthcare systems.
         </p>
       </div>
       <div class="coaching-right reveal">
-        <a href= https://calendly.com/forma-nova-sketchbook/1-hour-coaching class="link-arrow" target="_blank" rel="noopener">Book a session &rarr;</a>
-        <a href= https://calendly.com/forma-nova-sketchbook/20min class="btn btn-outlined" target="_blank" rel="noopener">Book a free 20 min session</a>
+        <a href="#experience" class="link-arrow">See my experience &rarr;</a>
+        <!-- RESUME BUTTON: hidden until the web-version resume is ready.
+             1) Save the PDF as assets/Geri_Arnold_Resume.pdf
+             2) Delete this comment's opening and closing lines so the button shows.
+        <a href="assets/Geri_Arnold_Resume.pdf" class="btn btn-outlined" target="_blank" rel="noopener">Download resume</a>
+        -->
+        <a href="mailto:geri.arnold@outlook.com" class="btn btn-filled">Email me</a>
       </div>
     </div>
   </section>
@@ -202,7 +229,43 @@
 
     </div>
 
-    <a href="#" class="explore-archive">Explore archive &rarr;</a>
+  </section>
+
+  <!-- EXPERIENCE & EDUCATION SNAPSHOT -->
+  <section class="snapshot" id="experience">
+    <div class="snapshot-header">
+      <p class="eyebrow">Experience &amp; Education</p>
+      <h2>Human Factors &amp; Ergonomics Specialist</h2>
+      <p class="snapshot-sub">Healthcare Systems | Agile Teams</p>
+    </div>
+    <div class="snapshot-grid">
+      <div class="snapshot-col snapshot-col-wide">
+        <h3 class="snapshot-heading">Experience</h3>
+        <ul class="snapshot-list">
+          <li><span class="snap-org">Humanscale</span><span class="snap-role">Ergonomic Consultant (Contract)</span><span class="snap-date">2026 to present</span></li>
+          <li><span class="snap-org">TEKsystems, Major U.S. Health Insurance Carrier</span><span class="snap-role">UX Designer (Contract)</span><span class="snap-date">2025 to 2026</span></li>
+          <li><span class="snap-org">Flexion, CMS Medicare Adjudication Platform</span><span class="snap-role">UX Designer &amp; UX Researcher</span><span class="snap-date">2022 to 2025</span></li>
+          <li><span class="snap-org">Verizon</span><span class="snap-role">Engineer III, UX &amp; UI Consultant</span><span class="snap-date">2019 to 2022</span></li>
+          <li><span class="snap-org">The Home Depot (via Synergis)</span><span class="snap-role">Senior Interaction Designer, Store Operations</span><span class="snap-date">2018 to 2019</span></li>
+        </ul>
+      </div>
+      <div class="snapshot-col">
+        <h3 class="snapshot-heading">Education</h3>
+        <ul class="snapshot-list">
+          <li><span class="snap-org">M.S., Industrial &amp; Manufacturing Systems Engineering (Human-Computer Engineering)</span><span class="snap-role">Iowa State University</span></li>
+          <li><span class="snap-org">M.F.A., Industrial, Interior &amp; Visual Communication Design</span><span class="snap-role">The Ohio State University</span></li>
+          <li><span class="snap-org">B.F.A., Industrial Design</span><span class="snap-role">Cleveland Institute of Art</span></li>
+        </ul>
+      </div>
+      <div class="snapshot-col">
+        <h3 class="snapshot-heading">Certifications</h3>
+        <ul class="snapshot-list">
+          <li><span class="snap-org">Associate Human Factors Professional (AHFP)</span><span class="snap-role">Board of Certification in Professional Ergonomics</span></li>
+          <li><span class="snap-org">Scrum Master Certified (SMC)</span><span class="snap-role">SCRUMstudy</span></li>
+          <li><span class="snap-org">DevOps Foundation</span><span class="snap-role">In progress</span></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <!-- QUOTE -->
@@ -218,9 +281,9 @@
   <footer id="contact">
     <div class="footer-col">
       <p class="footer-name">Geri Arnold</p>
-      <p class="footer-role">Product Design + Interaction UX Designer</p>
+      <p class="footer-role">Human Factors &amp; Ergonomics Specialist</p>
       <p class="footer-location">Beachwood, OH</p>
-      <a href="mailto:forma.nova.sketchbook@gmail.com" class="footer-email">forma.nova.sketchbook@gmail.com</a>
+      <a href="mailto:geri.arnold@outlook.com" class="footer-email">geri.arnold@outlook.com</a>
     </div>
     <div class="footer-col">
       <p class="footer-heading">Browse</p>
@@ -233,13 +296,16 @@
       </ul>
     </div>
     <div class="footer-col">
-      <p class="footer-heading">Get in touch</p>
-      <p class="footer-blurb">Open to coaching, consulting, and full-time roles focused on Human Factors and healthcare UX.</p>
-      <a href="https://calendly.com/YOUR-LINK/discovery" class="link-arrow" target="_blank" rel="noopener">Book a design session &rarr;</a>
+      <p class="footer-heading">Coaching &amp; Consulting</p>
+      <p class="footer-blurb">I coach designers and teams on applying Human Factors methods inside real engineering orgs, through my studio, Forma Nova Sketchbook.</p>
+      <a href="mailto:forma.nova.sketchbook@gmail.com" class="footer-email">forma.nova.sketchbook@gmail.com</a>
+      <ul class="footer-links">
+        <li><a href="https://calendly.com/forma-nova-sketchbook/20min" class="link-arrow" target="_blank" rel="noopener">Book a free 20 min session &rarr;</a></li>
+        <li><a href="https://calendly.com/forma-nova-sketchbook/1-hour-coaching" class="link-arrow" target="_blank" rel="noopener">Book a 1-hour coaching session &rarr;</a></li>
+      </ul>
     </div>
     <div class="footer-bottom">
       <p>&copy; <span id="year"></span> Geri Arnold. All rights reserved.</p>
-      <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
     </div>
   </footer>
 

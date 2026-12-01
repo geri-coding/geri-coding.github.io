@@ -263,6 +263,12 @@
   .legend-scale { font-size: 12px; color: var(--mid); margin-top: 8px; font-style: italic; }
 
   /* ── LESSONS ── */
+  /* ── DELIVERY RESULTS ── */
+  .results-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 64px; }
+  .result-card { border: 1px solid var(--border); border-radius: 6px; padding: 28px 32px; background: var(--white); }
+  .result-big { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(36px, 4vw, 48px); line-height: 1.1; color: var(--orange); margin-bottom: 12px; }
+  .result-card p { font-size: 15px; color: var(--mid); line-height: 1.6; }
+  @media (max-width: 768px) { .results-grid { grid-template-columns: 1fr; } }
   .lessons { margin-top: 40px; }
   .lesson { display: grid; grid-template-columns: 32px 1fr; gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--border); }
   .lesson:first-child { border-top: 1px solid var(--border); }
@@ -666,6 +672,22 @@
     <h2>The work delivered a set of <em>viable, side-by-side-evaluated pathways</em> to modernize MAC-controlled business rules.</h2>
     <div class="split-body">
       <p>Rather than a single recommendation, the research produced a decision framework: three solution options assessed against shared evaluation criteria, with the trade-offs of each made explicit so CMS and MAC stakeholders could make an informed build-, integrate-, or buy-decision.</p>
+    </div>
+  </div>
+
+  <div class="sub-label">
+    <span class="sub-label-arrow">›</span>
+    <span class="sub-label-text">Delivery Results</span>
+    <div class="sub-label-rule"></div>
+  </div>
+  <div class="results-grid">
+    <div class="result-card">
+      <div class="result-big">92% → 100%</div>
+      <p>Section 508 compliance (WCAG 2.1 AA). I led a cross-functional team of engineers and analysts through the remediation.</p>
+    </div>
+    <div class="result-card">
+      <div class="result-big">First</div>
+      <p>Cloud-processed Medicare claims milestone. My UX work on the Medicare Adjudication Platform (MAP) helped CMS reach it.</p>
     </div>
   </div>
 
